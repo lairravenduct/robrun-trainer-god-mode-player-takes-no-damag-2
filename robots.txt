@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lairravenduct.github.io/robrun-trainer-god-mode-player-takes-no-damag-2/sitemap.xml
